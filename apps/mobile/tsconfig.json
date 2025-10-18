@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["expo", "react", "react-native"],
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": ["app", "index.ts"]
+}
